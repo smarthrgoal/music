@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOHAMED MOUNIR – THE KING | The Complete Musical Archive</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-white font-[Cairo]">
+
+  <!-- شريط التنقل -->
+  <nav class="fixed top-0 w-full bg-black/90 backdrop-blur-md z-50 border-b border-yellow-600/30">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+      <h1 class="text-xl md:text-2xl font-black text-yellow-500 tracking-wider">THE KING</h1>
+      <ul class="hidden md:flex gap-6 text-sm font-bold text-gray-300">
+        <li><a href="#home" class="hover:text-yellow-400 transition">الرئيسية</a></li>
+        <li><a href="#library" class="hover:text-yellow-400 transition">المكتبة</a></li>
+        <li><a href="#biography" class="hover:text-yellow-400 transition">السيرة</a></li>
+        <li><a href="#discography" class="hover:text-yellow-400 transition">الألبومات</a></li>
+        <li><a href="#search" class="hover:text-yellow-400 transition">بحث</a></li>
+      </ul>
+      <button id="darkToggle" class="text-yellow-400 border border-yellow-400/50 px-3 py-1 rounded-full text-xs hover:bg-yellow-400 hover:text-black transition">🌙</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+    <div class="absolute inset-0 bg-gradient-to-b from-yellow-900/20 via-black to-black"></div>
+    <div class="relative z-10 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="text-yellow-500 font-bold tracking-[0.3em] text-sm mb-4">THE COMPLETE MUSICAL ARCHIVE</p>
+        <h2 class="text-5xl md:text-7xl font-black leading-tight">
+          محمد منير
+          <span class="block text-yellow-500 text-3xl md:text-5xl mt-2">THE KING</span>
+        </h2>
+        <p class="text-gray-300 mt-6 text-lg leading-relaxed">
+          أرشيف موسيقي وتاريخي شامل للفنان المصري محمد منير، من بداياته في السبعينيات حتى أحدث إصداراته. 
+          أكثر من 20 ألبومًا، وعشرات الأغاني التي غيّرت شكل الموسيقى المصرية.
+        </p>
+        <div class="mt-8 flex gap-4">
+          <a href="#library" class="bg-yellow-500 text-black font-bold px-8 py-3 rounded-full hover:bg-yellow-400 transition">استكشف المكتبة</a>
+          <a href="#biography" class="border border-yellow-500/50 text-yellow-400 font-bold px-8 py-3 rounded-full hover:bg-yellow-500/10 transition">السيرة الفنية</a>
+        </div>
+      </div>
+      <div class="relative">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/…/Mohamed_Mounir.jpg/600px-Mohamed_Mounir.jpg" 
+             alt="محمد منير" class="rounded-2xl shadow-2xl border-4 border-yellow-600/40 w-full object-cover">
+        <div class="absolute -bottom-4 -right-4 bg-yellow-500 text-black font-black px-6 py-2 rounded-full text-sm">منذ 1977</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline سريع -->
+  <section class="py-20 bg-zinc-950">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-black text-yellow-500 mb-12 text-center">محطات بارزة</h3>
+      <div class="relative border-r-2 border-yellow-600/40 pr-8 space-y-10">
+        <div class="relative"><span class="absolute -right-3 top-1 w-4 h-4 bg-yellow-500 rounded-full"></span>
+          <p class="text-yellow-400 font-bold">1977</p><p class="text-gray-300">أول ألبوم: "علموني عنيكي"</p></div>
+        <div class="relative"><span class="absolute -right-3 top-1 w-4 h-4 bg-yellow-500 rounded-full"></span>
+          <p class="text-yellow-400 font-bold">1981</p><p class="text-gray-300">"شبابيك" – نقطة التحول نحو الجاز</p></div>
+        <div class="relative"><span class="absolute -right-3 top-1 w-4 h-4 bg-yellow-500 rounded-full"></span>
+          <p class="text-yellow-400 font-bold">1992</p><p class="text-gray-300">"الطول واللون والحرية"</p></div>
+        <div class="relative"><span class="absolute -right-3 top-1 w-4 h-4 bg-yellow-500 rounded-full"></span>
+          <p class="text-yellow-400 font-bold">2003</p><p class="text-gray-300">"أحمر شفايف" – عودة قوية</p></div>
+        <div class="relative"><span class="absolute -right-3 top-1 w-4 h-4 bg-yellow-500 rounded-full"></span>
+          <p class="text-yellow-400 font-bold">2021</p><p class="text-gray-300">"باب الجمال" – آخر ألبوماته</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- المكتبة الموسيقية -->
+  <section id="library" class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-black text-yellow-500 mb-4 text-center">المكتبة الموسيقية</h3>
+      <p class="text-center text-gray-400 mb-10">تصفح الأرشيف حسب السنة، الألبوم، أو نوع الأغنية</p>
+
+      <!-- فلاتر -->
+      <div class="flex flex-wrap gap-4 justify-center mb-10">
+        <select id="filterYear" class="bg-zinc-900 border border-yellow-600/30 rounded-lg px-4 py-2 text-sm">
+          <option value="">كل السنوات</option>
+        </select>
+        <select id="filterType" class="bg-zinc-900 border border-yellow-600/30 rounded-lg px-4 py-2 text-sm">
+          <option value="">كل الأنواع</option>
+          <option value="album">ألبوم</option>
+          <option value="single">منفردة</option>
+          <option value="collaboration">دويتو</option>
+          <option value="movie">سينمائية</option>
+          <option value="national">وطنية</option>
+        </select>
+        <input id="searchInput" type="text" placeholder="ابحث عن أغنية..." class="bg-zinc-900 border border-yellow-600/30 rounded-lg px-4 py-2 text-sm w-64">
+      </div>
+
+      <!-- شبكة الأغاني -->
+      <div id="songsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- السيرة -->
+  <section id="biography" class="py-20 bg-zinc-950">
+    <div class="max-w-4xl mx-auto px-6">
+      <h3 class="text-3xl font-black text-yellow-500 mb-8 text-center">السيرة الفنية</h3>
+      <div class="space-y-6 text-gray-300 leading-relaxed">
+        <p><strong class="text-yellow-400">النشأة:</strong> وُلد محمد منير في 10 أكتوبر 1954 بقرية منشية النوبة بأسوان. تهجرت أسرته إلى القاهرة بعد بناء السد العالي، حيث درس التصوير السينمائي في جامعة حلوان[reference:25].</p>
+        <p><strong class="text-yellow-400">البدايات:</strong> اكتشفه الشاعر عبد الرحيم منصور والملحن أحمد منيب، ثم انضم إليهم الموسيقار هاني شنودة. أول ألبوم "علموني عنيكي" (1977)، ثم "شبابيك" (1981) الذي حقق نجاحًا هائلًا وأدخل الجاز إلى الموسيقى العربية.</p>
+        <p><strong class="text-yellow-400">التعاونات:</strong> تعاون مع كبار الشعراء والملحنين مثل عبد الرحيم منصور، أحمد منيب، هاني شنودة، يحيى خليل، وأمير طعيمة. كما قدم دويتوهات مع حميد الشاعري، عمرو دياب، خالد عجاج، وأنوشكا[reference:27].</p>
+        <p><strong class="text-yellow-400">السينما:</strong> شارك في أفلام يوسف شاهين: "حدوتة مصرية" (1982)، "اليوم السادس" (1986)، "المصير" (1997)، وقدم أغانيها الشهيرة مثل "حدوتة مصرية" و"على صوتك بالغنا"[reference:28].</p>
+        <p><strong class="text-yellow-400">الجوائز:</strong> حصل على جائزة "الأسطورة" من جوائز BAMA (2016)، وأوسكار الموسيقى العربية (2019)، وجائزة Joy Awards الفخرية (2023)، ووسام ماسبيرو للإبداع (2025)[reference:29].</p>
+        <p><strong class="text-yellow-400">التأثير:</strong> يُعتبر رائدًا في دمج التراث النوبي مع الجاز والبلوز والريغي، وأحد أهم أصوات الموسيقى المصرية والعربية خلال الخمسين عامًا الماضية.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- الديسكوغرافيا -->
+  <section id="discography" class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-black text-yellow-500 mb-10 text-center">الألبومات</h3>
+      <div id="albumsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- مشغل الموسيقى (وهمي) -->
+  <div class="fixed bottom-0 w-full bg-zinc-900 border-t border-yellow-600/40 px-4 py-3 flex items-center justify-between z-50">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 bg-yellow-500 rounded-full flex items-center justify-center text-black font-bold">▶</div>
+      <div>
+        <p id="playerTitle" class="text-sm font-bold text-yellow-400">اختر أغنية</p>
+        <p id="playerAlbum" class="text-xs text-gray-400">—</p>
+      </div>
+    </div>
+    <div class="flex-1 mx-4 h-1 bg-zinc-700 rounded-full">
+      <div id="playerProgress" class="h-full w-0 bg-yellow-500 rounded-full"></div>
+    </div>
+    <div class="text-xs text-gray-400">00:00</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
